@@ -1,0 +1,47 @@
+{
+  "format_version": 1,
+  "game_data_dir": "Kao-Game Windows 64-bit_Data",
+  "title": "Shizuka English Patch",
+  "files": [
+    {
+      "name": "resources.assets",
+      "original_sha256": "c9f422ec7b964bc3e897d817f08f9f0e85f84dc18607e6b3cd77f0954d4c7569",
+      "patched_sha256": "7302c675756ef9f621eaeadaa3ddb5b3c32d32b3d6b411846ff04ce494f87dcf",
+      "original_size": 1295332,
+      "patched_size": 52165488,
+      "patch_file": "resources.assets.shzd.gz",
+      "patch_sha256": "6f978291945ff769327053b2e658f611b1dcff0ffb7ae059b08661a234280224",
+      "records": 2608
+    },
+    {
+      "name": "sharedassets0.assets",
+      "original_sha256": "acfd4731ca2d37b1969c7584b44c0d95bb2cab405918d91120f3e2b42aa5abfe",
+      "patched_sha256": "d1e99c43c12d3f9e9e370672615d8d1dc1e539453b7caa7c6f57c7d531aed243",
+      "original_size": 907360,
+      "patched_size": 21006000,
+      "patch_file": "sharedassets0.assets.shzd.gz",
+      "patch_sha256": "3facce071a3c032daaa62dee0d995147ea9badfa8f6b74d6a73056319952b02b",
+      "records": 178
+    },
+    {
+      "name": "sharedassets3.assets",
+      "original_sha256": "544f4bc73dc4332881f83aba641c74a25bdd39d448d3553eadbc1aa725383ea1",
+      "patched_sha256": "6e01bbb27db714dca3bb276a984d2eec9ee8bbdfcb29abdeda26575305e3ea33",
+      "original_size": 166372648,
+      "patched_size": 280708344,
+      "patch_file": "sharedassets3.assets.shzd.gz",
+      "patch_sha256": "ad712e38aae4eecbccf73e27ca4e499928ca8c7706ca5cbd77d96e0d72915a5c",
+      "records": 5979
+    },
+    {
+      "name": "sharedassets0.resource",
+      "original_sha256": "c33e8a6a001230b4d1b7fbb987c9c597be1f8c69c3c4aa721d340eb2c4733a86",
+      "patched_sha256": "27b187df740fa5befd5d89d903a55d4351925a71559d50df23cce14f9e146da6",
+      "original_size": 127534281,
+      "patched_size": 154730979,
+      "patch_file": "sharedassets0.resource.shzd.gz",
+      "patch_sha256": "c110d2966dff9773ca37117021ab4eab4b3b1a89b15bb7b7fd8c43d1e506d25b",
+      "records": 1320
+    }
+  ]
+}
